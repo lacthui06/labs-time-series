@@ -1,0 +1,76 @@
+# Python & Test caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend
+node_modules/
+.next/
+out/
+
+# Virtual Environments & Secrets
+venv/
+.venv/
+.venv-*/
+env/
+.env
+.env.*
+!.env.example
+credentials.json
+kaggle.json
+
+# Jupyter & Local Scratch
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+scratch/
+*.log
+**/internal_changes.md
+
+# IDE & OS
+.vscode/*
+!.vscode/settings.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Datasets & Heavy Tables (Giu cau truc thu muc, khong commit du lieu tho/lon)
+**/data/*
+!**/data/.gitkeep
+!**/data/README.md
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.sqlite
+*.db
+*.tar
+*.tar.gz
+*.zip
+*.7z
+
+# Model Checkpoints & Weights (Tru manifest JSON hoac README)
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.bin
+*.pkl
+*.pickle
+*.safetensors
+!**/models/README.md
+!**/models/*.json
+
+# Run goc giu local; whitelist co chu dich bo evidence da kiem duyet
+**/outputs/runs/*
+!**/outputs/runs/.gitkeep
+**/outputs/archives/
+**/outputs/.registry.lock
+!**/outputs/published/**

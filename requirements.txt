@@ -1,0 +1,21 @@
+# Environment manifest for Time-Series Labs Monorepo
+# Luu y: KHONG ghi `python==x.y.z` vi khong phai cu phap pip hop le.
+# Derived Python requirement (giao Requires-Python cua cac pin ben duoi):
+#   Requires-Python: >=3.10
+# Verified local build: CPython 3.13.15 (64-bit)
+
+# Core Configuration & Testing (Bat buoc cho L0 va test suite)
+PyYAML>=6.0
+pytest>=8.0
+packaging>=24.0
+
+# Time-Series Analysis, Visualization & ML/DL (Dung cho Lab 1 - Lab 4)
+# Bo comment cac dong duoi day khi cai dat moi truong thuc nghiem:
+# numpy>=2.0
+# pandas>=2.2
+# matplotlib>=3.8
+# seaborn>=0.13
+# statsmodels>=0.14
+# scikit-learn>=1.5
+# xgboost>=2.1
+# torch>=2.0
